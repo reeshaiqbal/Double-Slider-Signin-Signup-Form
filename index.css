@@ -1,0 +1,178 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.main-container {
+  padding: 50px 30px;
+  border-radius: 10px;
+  min-width: 800px;
+  max-width: 1000px;
+  min-height: 500px;
+  margin: 0 20px;
+  background-color: #f6f5f7;
+  position: relative;
+  overflow: hidden;
+}
+
+.social-links {
+  margin: 20px 0;
+}
+
+.social-links a {
+  border: 1px solid #bbb;
+  border-radius: 50%;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 5px;
+  height: 40px;
+  width: 40px;
+}
+
+.signin-form,
+.signup-form {
+  position: absolute;
+  top: 0;
+  text-align: center;
+  padding: 0 20px;
+  width: 50%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f6f5f7;
+  overflow: hidden;
+}
+
+.signin-form {
+  left: 0;
+}
+
+.signup-form {
+  right: 0;
+}
+
+.wrapper {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.signin-form .wrapper {
+  transform: translateX(100%);
+}
+
+.signin-form.active .wrapper {
+  transform: translateX(0);
+}
+
+.signup-form .wrapper {
+  transform: translateX(-100%);
+}
+
+.signup-form.active .wrapper {
+  transform: translateX(0);
+}
+
+.signin-form h1,
+.signup-form h1 {
+  font-size: 40px;
+  font-weight: 1000;
+  margin-bottom: 10px;
+}
+
+.signin-form input,
+.signup-form input {
+  display: block;
+  width: 300px;
+  margin: 20px auto;
+  margin-bottom: 15px;
+  height: 35px;
+  font-size: 14px;
+  padding-left: 15px;
+  border: none;
+  background-color: #dbe2e9;
+}
+
+.signin-form button,
+.signup-form button {
+  padding: 10px 50px;
+  border: none;
+  border-radius: 20px;
+  font-size: 18px;
+  background-color: #e34234;
+  cursor: pointer;
+  color: white;
+  margin-top: 20px;
+}
+
+.overlay-container {
+  position: absolute;
+  background-color: #e34234;
+  left: 0;
+  top: 0;
+  width: 50%;
+  height: 100%;
+  overflow: hidden;
+  transition: 0.7s ease-in-out transform;
+}
+
+.overlay {
+  background-size: cover;
+  background-position: center center;
+  position: absolute;
+  left: 0%;
+  width: 200%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  transition: 0.7s ease-in-out transform;
+  z-index: 1;
+}
+
+.overlay-left,
+.overlay-right {
+  flex-basis: 50%;
+  text-align: center;
+}
+
+.overlay h1 {
+  font-size: 45px;
+  font-weight: 1000;
+  color: white;
+}
+
+.overlay p {
+  margin-top: 20px;
+  color: white;
+  padding-left: 30px;
+  padding-right: 30px;
+  font-size: 20px;
+}
+
+.overlay button {
+  margin-top: 30px;
+  padding: 11px 50px;
+  border: 2px solid white;
+  border-radius: 20px;
+  font-size: 18px;
+  background-color: transparent;
+  cursor: pointer;
+  color: white;
+}
