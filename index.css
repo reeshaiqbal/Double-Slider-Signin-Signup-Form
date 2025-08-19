@@ -71,6 +71,7 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
+  transition: transform 0.7s ease-in-out;
 }
 
 .signin-form .wrapper {
